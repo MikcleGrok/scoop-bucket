@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.24.0",
+  "version": "1.25.0",
   "description": "Compare AI models on OpenRouter by quality and price.",
   "homepage": "https://github.com/MikcleGrok/openrouter-model-tracker",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.24.0/openrouter-1.24.0-windows-amd64.zip",
-      "hash": "19c34e4785c26492576535ab2f80b7cf4924094c9327daab457651ed9f92999d"
+      "url": "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.25.0/openrouter-1.25.0-windows-amd64.zip",
+      "hash": "8e653800a955548448dcecde33258308709c36bcac61b61eb6073c1e3c3a7af5"
     }
   },
   "bin": [
